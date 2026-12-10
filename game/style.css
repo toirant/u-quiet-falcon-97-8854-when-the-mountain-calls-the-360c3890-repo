@@ -1,0 +1,43 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #0d0f14; color: #d8d3c3; font-family: "DejaVu Sans Mono", "Courier New", monospace; }
+#app { width: 1280px; margin: 0 auto; padding: 8px 10px; }
+#titlebar { display: flex; justify-content: space-between; align-items: baseline; padding: 4px 2px 8px; border-bottom: 2px solid #5a4632; }
+#game-title { font-size: 22px; font-weight: bold; letter-spacing: 3px; color: #f2c14e; }
+#game-sub { font-size: 12px; color: #9a8f7a; }
+#middle { display: flex; gap: 10px; margin-top: 8px; height: 544px; }
+#mapwrap { position: relative; flex: 0 0 864px; }
+#map { display: block; background: #11141b; border: 2px solid #5a4632; }
+#banner {
+  position: absolute; left: 0; right: 0; top: 8px; text-align: center;
+  font-size: 17px; font-weight: bold; letter-spacing: 2px; color: #ffd75e;
+  background: rgba(20, 12, 4, 0.88); padding: 6px 4px; border-top: 1px solid #8a6d3b; border-bottom: 1px solid #8a6d3b;
+}
+#panel { flex: 1; display: flex; flex-direction: column; gap: 6px; min-height: 0; overflow: hidden; }
+#panel section { border: 1px solid #4a4034; background: #15171e; padding: 6px 8px; }
+#panel h2 { font-size: 11px; letter-spacing: 2px; color: #f2c14e; margin-bottom: 3px; }
+#panel div { font-size: 12px; line-height: 1.4; }
+#seed-line { color: #8fd3ff; font-weight: bold; }
+#region-line { color: #a8e6a1; font-weight: bold; }
+#region-bar { height: 6px; background: #2a2d36; margin-top: 4px; }
+#region-fill { height: 6px; background: #f2c14e; width: 11%; }
+#quest-line { color: #ffd75e; }
+#clue-line { color: #c9b8ff; font-style: italic; font-size: 12px; }
+#gear-line { color: #e8e0cc; }
+#vitals-line { color: #ff9d7a; }
+#choice-box { border-color: #8a6d3b !important; background: #1d1710 !important; }
+#choice-line { color: #ffe9a8; }
+#log-box { flex: 1; min-height: 0; overflow: hidden; }
+#log-line { font-size: 12px; color: #b8b0a0; white-space: pre-wrap; overflow: hidden; }
+#foot { display: flex; justify-content: space-between; gap: 12px; margin-top: 8px; padding-top: 6px; border-top: 2px solid #5a4632; font-size: 11px; color: #9a8f7a; }
+#credits { text-align: right; color: #7d7466; }
+.hidden { display: none !important; }
+#endscreen {
+  position: fixed; inset: 0; background: rgba(5, 5, 8, 0.82);
+  display: flex; align-items: center; justify-content: center; z-index: 10;
+}
+#endcard { width: 640px; background: #15171e; border: 2px solid #f2c14e; padding: 28px 32px; text-align: center; }
+#end-title { color: #f2c14e; letter-spacing: 3px; font-size: 26px; margin-bottom: 12px; }
+#end-outcome { font-size: 16px; line-height: 1.6; color: #ffe9a8; margin-bottom: 14px; }
+#end-stats { font-size: 13px; line-height: 1.8; color: #b8b0a0; white-space: pre-wrap; margin-bottom: 14px; }
+#end-credit { font-size: 11px; color: #7d7466; margin-bottom: 6px; }
+#end-hint { font-size: 12px; color: #9a8f7a; }
